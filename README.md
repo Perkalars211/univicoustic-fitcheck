@@ -1,6 +1,6 @@
 # UniVicoustic distributor fit check
 
-Internal tool for key account managers: 15 questions, a Go, Hold or No-go result, and a summary to paste into Copper. Plain HTML, CSS and JavaScript with no build step. The page is marked noindex and robots.txt disallows crawling.
+Internal tool for key account managers: a 14-question call script that steers the conversation (opening, questions with follow-ups and bridges, objection replies, closing scripts), a Go, Hold or No-go result, and a summary to paste into Copper. Plain HTML, CSS and JavaScript with no build step. The page is marked noindex and robots.txt disallows crawling.
 
 - `index.html`, `css/styles.css`, `js/questions.js` (questions, points, knock-out flags), `js/app.js` (screens, scoring, summary).
 - `js/config.js`: leave `saveEndpoint` empty to hide the "Save to Copper" button.
